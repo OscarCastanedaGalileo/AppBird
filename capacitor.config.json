@@ -1,0 +1,10 @@
+{
+  "appId": "com.example.appbird",
+  "appName": "AppBird",
+  "webDir": "dist",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
